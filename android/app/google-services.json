@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "226156446776",
+    "project_id": "flutter-chat-app-4512c",
+    "storage_bucket": "flutter-chat-app-4512c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226156446776:android:7564af626ba96e21d4d2cd",
+        "android_client_info": {
+          "package_name": "com.example.chat_app1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlR7JylM3XWPrVvm5hpxrRBuAIXrXvT-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226156446776:android:69b290b76d0e2203d4d2cd",
+        "android_client_info": {
+          "package_name": "com.example.rent_car_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlR7JylM3XWPrVvm5hpxrRBuAIXrXvT-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
